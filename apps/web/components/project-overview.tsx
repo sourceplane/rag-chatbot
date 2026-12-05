@@ -20,14 +20,14 @@ const ProjectOverview = () => {
         <p>
           The{" "}
           <Link
-            href="https://sdk.vercel.ai/docs/reference/ai-sdk-ui/use-chat"
+            href="https://ai-sdk.dev/docs/reference/ai-sdk-ui/use-chat"
             className="text-blue-500"
           >
             useChat
           </Link>{" "}
           hook along with the{" "}
           <Link
-            href="https://sdk.vercel.ai/docs/reference/ai-sdk-core/stream-text"
+            href="https://ai-sdk.dev/docs/reference/ai-sdk-core/stream-text"
             className="text-blue-500"
           >
             streamText
@@ -40,7 +40,7 @@ const ProjectOverview = () => {
           Learn how to build this project by following this{" "}
           <Link
             className="text-blue-500"
-            href="https://sdk.vercel.ai/docs/guides/rag-chatbot"
+            href="https://ai-sdk.dev/docs/guides/rag-chatbot"
             target="_blank"
           >
             guide

@@ -142,7 +142,7 @@ suite in `prod`) is left out with a notice.
 
 The chat runs on Workers AI (`@cf/meta/llama-4-scout-17b-16e-instruct`)
 unless the environment's Worker has an `AI_GATEWAY_API_KEY` — a
-[Vercel AI Gateway](https://vercel.com/ai-gateway) key. With one, the chat is
+Vercel AI Gateway key. With one, the chat is
 `openai/gpt-4o` through the gateway, the model the upstream template shipped
 with. Per environment:
 

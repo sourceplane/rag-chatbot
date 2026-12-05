@@ -145,7 +145,7 @@ for comp_path in ("apps/web", "infra/terraform/supabase", "infra/terraform/cloud
 # The upstream's own links survive the rename: the AI SDK guide that builds
 # this template lives at a path ending in the baseline's slug.
 overview = (tree / "apps/web/components/project-overview.tsx").read_text()
-if 'href="https://sdk.vercel.ai/docs/guides/rag-chatbot"' not in overview:
+if 'href="https://ai-sdk.dev/docs/guides/rag-chatbot"' not in overview:
     bad("the chat page's link to the AI SDK guide was renamed")
 
 # The wrangler config is committed, and is the fixture render of the
