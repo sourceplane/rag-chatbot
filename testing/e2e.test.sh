@@ -400,7 +400,7 @@ if "Retrieval Augmented Generation Preview" in home:
     bad("the chat page still carries the baseline's name")
 if 'placeholder="Ask me anything..."' not in home:
     bad("the chat page has no chat input")
-if 'href="https://sdk.vercel.ai/docs/guides/rag-chatbot"' not in home:
+if 'href="https://ai-sdk.dev/docs/guides/rag-chatbot"' not in home:
     bad("the chat page's link to the AI SDK guide was renamed")
 # The Open Graph image link is absolute, resolved against the origin the
 # build was given (component.yaml's NEXT_PUBLIC_SITE_URL, rebranded): the

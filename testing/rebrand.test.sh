@@ -112,8 +112,8 @@ check "org-owned identity is not renamed" \
 
 echo "── rebrand: what spells the slug and is not this baseline's"
 check "the AI SDK guide the chat page links to is upstream's" \
-  "$acme" apps/web/components/project-overview.tsx '            href="https://sdk.vercel.ai/docs/guides/rag-chatbot"' \
-  '            href="https://sdk.vercel.ai/docs/guides/rag-chatbot"'
+  "$acme" apps/web/components/project-overview.tsx '            href="https://ai-sdk.dev/docs/guides/rag-chatbot"' \
+  '            href="https://ai-sdk.dev/docs/guides/rag-chatbot"'
 check "…and so is the same guide at its current host" \
   "$acme" apps/web/README.md 'The [guide](https://ai-sdk.dev/docs/guides/rag-chatbot) builds it.' \
   'The [guide](https://ai-sdk.dev/docs/guides/rag-chatbot) builds it.'
@@ -169,7 +169,7 @@ verify "a leftover worker name fails" \
 verify "a leftover code identifier fails (no rule renames it — so nothing may spell it)" \
   "$acme" apps/web/app/x.ts 'export class RagChatbot {}' fail --values
 verify "the upstream guide's links are not residue" \
-  "$acme" apps/web/components/project-overview.tsx 'href="https://sdk.vercel.ai/docs/guides/rag-chatbot"' pass --values
+  "$acme" apps/web/components/project-overview.tsx 'href="https://ai-sdk.dev/docs/guides/rag-chatbot"' pass --values
 verify "a clean product passes" \
   "$acme" package.json '"name": "acme-rag"' pass --values
 
